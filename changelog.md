@@ -1,5 +1,9 @@
 # CustomProfiles Changelog
 
+## v1.1.6-beta.3 (2026-12-06)
+- Happy textures mod compatibility fix (again)
+- Mac and iOS compatibility! Thanks jasmine :D
+
 ## v1.1.6-beta.2 (2026-11-27)
 - Settings touch fix
 - Load comments button z order fix

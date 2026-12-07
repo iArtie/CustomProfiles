@@ -48,8 +48,8 @@ void ownUtils::FixLayer(CCLayer* layer, int width, int height) {
                 for (auto* child : CCArrayExt<CCNode*>(list->getChildren())) {
                     auto id = child->getID();
                     if (id == "left-border" || id == "right-border" || id == "top-border" ||
-                        id == "bottom-border" || id == "alphalaneous.happy_textures/outline" ||
-                        id == "alphalaneous.happy_textures/special-border") {
+                        id == "bottom-border" || id == "uproxide.happy_textures/outline" ||
+                        id == "uproxide.happy_textures/special-border") {
                         child->setVisible(false);
                     }
                 }

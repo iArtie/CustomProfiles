@@ -16,7 +16,7 @@ class $modify(CustomProfilesPage,ProfilePage) {
     static void onModify(auto& self) {
         if (!self.setHookPriorityAfterPost(
             "ProfilePage::setupCommentsBrowser",
-            "alphalaneous.happy_textures"
+            "uproxide.happy_textures"
         )) {
             log::warn("Failed to set hook priority AfterPost");
         }
